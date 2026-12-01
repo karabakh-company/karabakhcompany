@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "id": 72605,
+   "title": "Karabakh Company | Farid's Birthday Convoy",
+   "summary": "Moments in Farid's Birthday Convoy 📸",
+   "published_at": "2026-12-01 17:50:58",
+   "url": "https://truckersmp.com/vtc/81836/news/72605"
+  },
+  {
    "id": 72246,
    "title": "🤝Karabakh Company x Transcom Partnership",
    "summary": "Karabakh Company x Transcom",
@@ -62,13 +69,6 @@
    "summary": "Karabakh Company has successfully implemented a custom Automated Ban Monitoring System to streamline HR compliance and driver management on TruckersMP. Here is an overview of how our system operates, why we built it, and our key recommendations for other Virtual Trucking Companies looking to elevate their organizational standards.",
    "published_at": "2026-09-29 09:55:00",
    "url": "https://truckersmp.com/vtc/81836/news/71042"
-  },
-  {
-   "id": 70670,
-   "title": "Karabakh Company at Portside Legends Edition",
-   "summary": "Karabakh Company proudly joined Wortex Group Company’s Portside Legends Edition convoy, enjoying a great evening of teamwork, community, and professional driving.",
-   "published_at": "2026-09-08 12:00:00",
-   "url": "https://truckersmp.com/vtc/81836/news/70670"
   }
  ]
 }
