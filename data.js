@@ -30,11 +30,12 @@ window.SITE = {
 
   /* PARTNERS: copy/delete a line to add/remove a partner */
   partners: [
-    { n: "Noxen Group", url: "https://truckersmp.com/vtc/87113", img: "https://static.truckersmp.com/images/vtc/logo/87113.1793566206.png" },
+    { n: "Noxen Group", url: "https://truckersmp.com/vtc/87113", img: "https://static.truckersmp.com/images/vtc/logo/87113.1796155793.png" },
     { n: "TRANSCOM", url: "https://truckersmp.com/vtc/84721", img: "https://static.truckersmp.com/images/vtc/logo/84721.1772118558.png" },
     { n: "NovaOPS", url: "https://truckersmp.com/vtc/93653", img: "https://static.truckersmp.com/images/vtc/logo/93653.1794993812.png" },
     { n: "Storm Media", url: "https://truckersmp.com/vtc/92732", img: "https://static.truckersmp.com/images/vtc/logo/92732.1791029752.png" },
     { n: "Orvion Convoy Control", url: "https://truckersmp.com/vtc/87827", img: "https://static.truckersmp.com/images/vtc/logo/87827.1784379725.png" },
+    { n: "Wortex Group Company", url: "https://truckersmp.com/vtc/84231", img: "https://static.truckersmp.com/images/vtc/logo/84231.1788968852.png" },
   ],
 
   /* EVENTS: date = YYYY-MM-DD. Past events hide automatically. */
