@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "id": 72950,
+   "title": "Karabakh Company | December Convoy Recap",
+   "summary": "Karabakh Company wrapped up its December Convoy on 14 December 2026 with smooth execution and great energy. Thank you to everyone who joined, and check out the convoy photo highlights below!",
+   "published_at": "2026-12-21 07:45:00",
+   "url": "https://truckersmp.com/vtc/81836/news/72950"
+  },
+  {
    "id": 72605,
    "title": "Karabakh Company | Farid's Birthday Convoy",
    "summary": "Moments in Farid's Birthday Convoy 📸",
@@ -62,13 +69,6 @@
    "summary": "Karabakh Company proudly participated in Eternal Transport’s **October Convoy 2026**, demonstrating teamwork, discipline, and safe driving throughout the convoy. We thank Eternal Transport for the invitation and excellent organization, and look forward to meeting again at future convoys! 🤝🚛",
    "published_at": "2026-10-24 12:00:00",
    "url": "https://truckersmp.com/vtc/81836/news/71643"
-  },
-  {
-   "id": 71042,
-   "title": "Karabakh Company Introduces Automated Ban Monitoring System",
-   "summary": "Karabakh Company has successfully implemented a custom Automated Ban Monitoring System to streamline HR compliance and driver management on TruckersMP. Here is an overview of how our system operates, why we built it, and our key recommendations for other Virtual Trucking Companies looking to elevate their organizational standards.",
-   "published_at": "2026-09-29 09:55:00",
-   "url": "https://truckersmp.com/vtc/81836/news/71042"
   }
  ]
 }
